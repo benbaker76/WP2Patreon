@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+data/
+patreon_state.json
+patreon_state_*.json
+patreon-*.png
+probe-*.png
